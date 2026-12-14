@@ -1,31 +1,5 @@
-```python
-print("===== SIMPLE CALCULATOR - VERSION 2 =====")
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-num1 = float(input("Enter first number: "))
-operator = input("Enter operator (+, -, *, /, %): ")
-num2 = float(input("Enter second number: "))
-
-if operator == "+":
-    print("Result:", num1 + num2)
-
-elif operator =exit= "-":
-    print("Result:", num1 - num2)
-
-elif operator == "%":
-    if num2 != 0:
-        print("Result:", num1 % num2)
-    else:
-        print("Error! Modulus by zero is not allowed.")
-
-elif operator == "*":
-    print("Result:", num1 * num2)
-
-elif operator == "/":
-    if num2 != 0:
-        print("Result:", num1 / num2)
-    else:
-        print("Error! Division by zero is not allowed.")
-
-else:
-    print("Invalid operator!")
-```
+print("Addition:", a + b)
+print("Subtraction:", a - b)
